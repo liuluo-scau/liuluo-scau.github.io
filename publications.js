@@ -210,6 +210,7 @@ window.PUBLICATIONS = [
         "pages": "146719",
         "doi": "10.1016/j.jclepro.2025.146719",
         "url": "https://linkinghub.elsevier.com/retrieve/pii/S0959652625020694",
+        "pdfFile": "assets/10.1016-j.jclepro.2025.146719.pdf",
         "language": "en",
         "correspondingAuthors": [
             "Liu Luo","Qiao Zhi"
@@ -941,6 +942,7 @@ window.PUBLICATIONS = [
         "pages": "111624",
         "doi": "10.1016/j.rse.2019.111624",
         "url": "https://linkinghub.elsevier.com/retrieve/pii/S0034425719306443",
+        "pdfFile": "assets/10.1016-j.rse.2019.111624.pdf",
         "language": "en",
         "correspondingAuthors": [
             "Xiao Xiangming","Hu Yueming"
